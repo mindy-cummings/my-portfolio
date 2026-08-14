@@ -372,3 +372,42 @@ ul,ol{margin:0;padding:0;list-style:none;}
   .contact{background:#fff;color:#000;}
   .contact h2{color:#000;}
 }
+
+/* ================= CV VIEWER ================= */
+.cv-frame{
+  max-width:900px;margin:0 auto;
+  border:1px solid var(--line);border-radius:var(--r);
+  overflow:hidden;background:#fff;box-shadow:var(--shadow-lg);
+}
+.cv-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;flex-wrap:wrap;
+  padding:13px 18px;background:var(--bg-alt);
+  border-bottom:1px solid var(--line);
+}
+.cv-file{
+  font-size:13.5px;color:var(--muted);
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+.cv-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+.cv-actions a{
+  font-size:13.5px;text-decoration:none;color:var(--body);
+  padding:7px 15px;border-radius:100px;border:1px solid var(--line);
+  background:#fff;transition:.2s;white-space:nowrap;
+}
+.cv-actions a:hover{border-color:var(--ink);color:var(--ink);}
+.cv-dl{background:var(--ink) !important;color:#fff !important;border-color:var(--ink) !important;}
+.cv-dl:hover{background:var(--accent) !important;border-color:var(--accent) !important;color:#fff !important;}
+
+.cv-object{display:block;width:100%;height:820px;border:0;background:#f1f5f9;}
+
+.cv-fallback{padding:60px 30px;text-align:center;}
+.cv-fallback p{margin-bottom:10px;}
+.cv-fallback .btn{margin-top:14px;}
+
+@media (max-width:760px){
+  .cv-object{height:520px;}
+  .cv-bar{justify-content:center;text-align:center;}
+  .cv-actions a{flex:1;text-align:center;}
+}
+@media print{ .cv-frame{display:none;} }
