@@ -411,11 +411,3 @@ ul,ol{margin:0;padding:0;list-style:none;}
   .cv-actions a{flex:1;text-align:center;}
 }
 @media print{ .cv-frame{display:none;} }
-
-/* contact: portfolio link */
-.contact-links{margin:20px 0 0;font-size:15px;}
-.contact-links a{
-  color:var(--accent-line);text-decoration:none;
-  border-bottom:1px solid rgba(252,211,77,.35);padding-bottom:2px;transition:.2s;
-}
-.contact-links a:hover{color:#fff;border-bottom-color:#fff;}
